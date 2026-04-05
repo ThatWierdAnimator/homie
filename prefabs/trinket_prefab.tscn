@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://d0tc5rnhet6u8"]
+
+[ext_resource type="Script" uid="uid://cyuqs26iwcl1i" path="res://scripts/trinket_logic.gd" id="1_8p8xj"]
+[ext_resource type="Texture2D" uid="uid://0wi510f5knrf" path="res://sprites/trinkets/box.png" id="2_kpn6l"]
+[ext_resource type="Texture2D" uid="uid://b0j22lkqybni1" path="res://sprites/ui/long-menu.png" id="2_vqtsa"]
+[ext_resource type="Texture2D" uid="uid://bk8f5wbxtvn7f" path="res://sprites/ui/dark-evil-menu.png" id="4_v0ms2"]
+[ext_resource type="Texture2D" uid="uid://dfm0nhssrefmb" path="res://sprites/ui/dark-menu.png" id="5_yqs8j"]
+
+[node name="TrinketPrefab" type="Control" unique_id=827632206 node_paths=PackedStringArray("description", "sell_menu")]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1077.0
+offset_bottom = -573.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+script = ExtResource("1_8p8xj")
+description = NodePath("VBoxContainer")
+sell_menu = NodePath("VBoxContainer2")
+
+[node name="Button" type="Button" parent="." unique_id=1221992343]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
+
+[node name="Sprite2D" type="Sprite2D" parent="Button" unique_id=946520567]
+position = Vector2(38, 37)
+scale = Vector2(0.30001426, 0.30001426)
+texture = ExtResource("2_kpn6l")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1865347057]
+visible = false
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 0
+offset_top = 72.0
+offset_right = 250.0
+offset_bottom = 205.0
+theme_override_constants/separation = 9
+
+[node name="name" type="Label" parent="VBoxContainer" unique_id=1606603943]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 8
+text = "lorem on my ipsum"
+autowrap_mode = 2
+
+[node name="description" type="Label" parent="VBoxContainer" unique_id=1562350466]
+custom_minimum_size = Vector2(250, 1)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 8
+text = "Lorem's every card that attempts to ipsum any client's lorem by like 5 feet or smth idk man"
+autowrap_mode = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="." unique_id=1880173561]
+visible = false
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 0
+offset_top = 79.0
+offset_right = 250.0
+offset_bottom = 201.0
+
+[node name="description" type="Label" parent="VBoxContainer2" unique_id=1594989976]
+custom_minimum_size = Vector2(250, 1)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 8
+text = "sell this trinket for like $1.00 man?"
+autowrap_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer2" unique_id=1031410536]
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="VBoxContainer2/HBoxContainer" unique_id=852693869]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+texture_normal = ExtResource("2_vqtsa")
+texture_pressed = ExtResource("4_v0ms2")
+texture_hover = ExtResource("5_yqs8j")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="VBoxContainer2/HBoxContainer/TextureButton" unique_id=1082546599]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 2.0
+offset_right = 97.0
+offset_bottom = 30.0
+text = "Sell"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_up" from="Button" to="." method="_on_button_button_up"]
+[connection signal="focus_exited" from="Button" to="." method="_on_button_focus_exited"]
+[connection signal="mouse_entered" from="Button" to="." method="_on_button_mouse_entered"]
+[connection signal="mouse_exited" from="Button" to="." method="_on_button_mouse_exited"]
+[connection signal="button_down" from="VBoxContainer2/HBoxContainer/TextureButton" to="." method="_on_sell_button_down"]

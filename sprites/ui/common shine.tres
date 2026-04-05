@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://ca1f78a6lsj8y"]
+
+[ext_resource type="Texture2D" uid="uid://bvrd2myjjnp18" path="res://sprites/ui/common shine-0.png" id="1_460dx"]
+[ext_resource type="Texture2D" uid="uid://dartpkkqomobn" path="res://sprites/ui/common shine-1.png" id="2_o61xr"]
+
+[resource]
+frames = 2
+frame_0/texture = ExtResource("1_460dx")
+frame_0/duration = 0.2
+frame_1/texture = ExtResource("2_o61xr")
+frame_1/duration = 0.2

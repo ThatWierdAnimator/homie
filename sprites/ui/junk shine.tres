@@ -1,0 +1,11 @@
+[gd_resource type="AnimatedTexture" format=3 uid="uid://covas7qd8yo1t"]
+
+[ext_resource type="Texture2D" uid="uid://b2xu67vxt1fh4" path="res://sprites/ui/junk shine-0.png" id="1_wpv0g"]
+[ext_resource type="Texture2D" uid="uid://3m0bno7s6c5q" path="res://sprites/ui/junk shine-1.png" id="2_uls8p"]
+
+[resource]
+frames = 2
+frame_0/texture = ExtResource("1_wpv0g")
+frame_0/duration = 0.2
+frame_1/texture = ExtResource("2_uls8p")
+frame_1/duration = 0.2

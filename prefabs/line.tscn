@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bgbpct2fu1113"]
+
+[ext_resource type="Texture2D" uid="uid://cwih6auujd3x4" path="res://sprites/blatform.png" id="1_ccdpt"]
+
+[node name="Line" type="Node2D" unique_id=837218160]
+scale = Vector2(1, 0.99067074)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=652414446]
+scale = Vector2(0.052764017, 8.499097)
+texture = ExtResource("1_ccdpt")

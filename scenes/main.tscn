@@ -1,0 +1,1402 @@
+[gd_scene format=3 uid="uid://bwbyho0g24k1w"]
+
+[ext_resource type="Texture2D" uid="uid://db2yxdchky1qr" path="res://sprites/scenery/background.png" id="1_bu4jf"]
+[ext_resource type="Texture2D" uid="uid://mgxc1r1h6nac" path="res://sprites/scenery/floor.png" id="2_o7ddy"]
+[ext_resource type="Texture2D" uid="uid://bo0hvxy33opf8" path="res://sprites/homeless/homeless-bargain-0.png" id="3_0loja"]
+[ext_resource type="Texture2D" uid="uid://jvoq2lvvtibm" path="res://sprites/homeless/homeless-bargain-1.png" id="4_ids8r"]
+[ext_resource type="Texture2D" uid="uid://bsd648t4mkuig" path="res://sprites/homeless/homeless-bargain-2.png" id="5_dnhof"]
+[ext_resource type="Texture2D" uid="uid://dy18o10mjhqcj" path="res://sprites/homeless/homeless-bargain-3.png" id="6_1v6qk"]
+[ext_resource type="Texture2D" uid="uid://bqcxx2y2shkw7" path="res://sprites/homeless/homeless-flinch-0.png" id="7_augu2"]
+[ext_resource type="Texture2D" uid="uid://bf7u760e12l1s" path="res://sprites/homeless/homeless-idle-0.png" id="8_tm6hj"]
+[ext_resource type="Texture2D" uid="uid://g2l1idkbxnhx" path="res://sprites/homeless/homeless-idle-1.png" id="9_kf5aa"]
+[ext_resource type="Texture2D" uid="uid://m6vwf7ohbuq1" path="res://sprites/homeless/homeless-place-0.png" id="10_t5ykj"]
+[ext_resource type="Texture2D" uid="uid://cn2j1jclr1ckb" path="res://sprites/homeless/homeless-place-1.png" id="11_e755i"]
+[ext_resource type="Texture2D" uid="uid://3um1dslo6w4t" path="res://sprites/homeless/homeless-true-idle.png" id="12_ro3en"]
+[ext_resource type="Texture2D" uid="uid://dl5fo5rmljccc" path="res://sprites/homeless/homeless-wave.png" id="13_od4ux"]
+[ext_resource type="Script" uid="uid://dflls5isxqgvr" path="res://scripts/homie.gd" id="14_xhfw6"]
+[ext_resource type="Texture2D" uid="uid://7vbgja1kfbi4" path="res://sprites/scenery/box.png" id="15_1epgm"]
+[ext_resource type="Texture2D" uid="uid://df8sx8v0o5ln5" path="res://sprites/trinkets/box_anim.png" id="16_152kg"]
+[ext_resource type="Texture2D" uid="uid://cdfrc665vbmqj" path="res://sprites/trinkets/cans_anim.png" id="17_r4e17"]
+[ext_resource type="Texture2D" uid="uid://bsqghwu08teni" path="res://sprites/trinkets/certification_anim.png" id="18_y57op"]
+[ext_resource type="Texture2D" uid="uid://dem51n40jlp53" path="res://sprites/trinkets/crown_anim.png" id="19_mlv25"]
+[ext_resource type="Texture2D" uid="uid://cpui5hpgx3wyj" path="res://sprites/trinkets/driller's glasses_anim.png" id="20_a82wo"]
+[ext_resource type="Texture2D" uid="uid://cngfejvnx8nvn" path="res://sprites/trinkets/folded napkin_anim.png" id="21_gdvew"]
+[ext_resource type="Texture2D" uid="uid://i4caa5e0qjwd" path="res://sprites/trinkets/fragrance diffuser_anim.png" id="22_kjtvk"]
+[ext_resource type="Texture2D" uid="uid://cw00clmn8vt3" path="res://sprites/trinkets/hanging chad_anim.png" id="23_xrs0c"]
+[ext_resource type="Texture2D" uid="uid://dhx4go4jxligl" path="res://sprites/trinkets/happy boi_anim.png" id="24_xljpf"]
+[ext_resource type="Texture2D" uid="uid://4of6dsrs65ch" path="res://sprites/trinkets/hourglass_anim.png" id="25_j4bwh"]
+[ext_resource type="Texture2D" uid="uid://b8lcdnbhdw4lr" path="res://sprites/trinkets/megaphone_anim.png" id="26_ksmap"]
+[ext_resource type="Texture2D" uid="uid://b46lgapmyu8kr" path="res://sprites/trinkets/mirrored family guy clip_anim.png" id="27_ygd8o"]
+[ext_resource type="Texture2D" uid="uid://bwwbja63jg0ys" path="res://sprites/trinkets/nickle_anim.png" id="28_2s0kr"]
+[ext_resource type="Texture2D" uid="uid://daqrpid7lerp4" path="res://sprites/trinkets/picture perfect_anim.png" id="29_xaipn"]
+[ext_resource type="Texture2D" uid="uid://cvbe286uqs5lr" path="res://sprites/trinkets/twinkly nelt_anim.png" id="30_ndrjj"]
+[ext_resource type="Script" uid="uid://b5l07c2ukq7l" path="res://scripts/merchandise.gd" id="31_ih3m7"]
+[ext_resource type="Texture2D" uid="uid://b0r8ltwc2ejxk" path="res://sprites/ui/modifier-tag.png" id="32_11yus"]
+[ext_resource type="Texture2D" uid="uid://bxf2cf2lrrjkj" path="res://sprites/ui/tag.png" id="33_b6ruc"]
+[ext_resource type="Texture2D" uid="uid://b0j22lkqybni1" path="res://sprites/ui/long-menu.png" id="34_155or"]
+[ext_resource type="Texture2D" uid="uid://bk8f5wbxtvn7f" path="res://sprites/ui/dark-evil-menu.png" id="35_vtx2l"]
+[ext_resource type="Texture2D" uid="uid://dfm0nhssrefmb" path="res://sprites/ui/dark-menu.png" id="36_63lxy"]
+[ext_resource type="Texture2D" uid="uid://ddoywkeqp1dax" path="res://sprites/ui/tax-menu.png" id="37_fjhjs"]
+[ext_resource type="Texture2D" uid="uid://bktjiprb78r52" path="res://sprites/ui/bond-menu.png" id="38_bfu41"]
+[ext_resource type="Texture2D" uid="uid://chpexffnhdok0" path="res://sprites/ui/annoyance-menu.png" id="39_r4ag1"]
+[ext_resource type="Texture2D" uid="uid://bcfpc07v083aj" path="res://sprites/ui/menu.png" id="40_v0wtd"]
+[ext_resource type="Texture2D" uid="uid://b4ttd2rfahejq" path="res://sprites/scenery/trinket shelf.png" id="41_sgvw8"]
+[ext_resource type="Texture2D" uid="uid://dplicqd8suapm" path="res://sprites/scenery/shelf rail.png" id="42_6nfnn"]
+[ext_resource type="Texture2D" uid="uid://cnpdiyasrtuf3" path="res://sprites/ui/open box menu.png" id="43_4ue30"]
+[ext_resource type="Texture2D" uid="uid://cyivw70nyh3g" path="res://sprites/ui/rare shine.tres" id="44_k42av"]
+[ext_resource type="Script" uid="uid://c6gvc2jmw5gyj" path="res://scripts/shine.gd" id="45_gr8w0"]
+[ext_resource type="Texture2D" uid="uid://0wi510f5knrf" path="res://sprites/trinkets/box.png" id="46_673bd"]
+[ext_resource type="Script" uid="uid://chiwfb50mwiox" path="res://scripts/jippy.gd" id="47_akjxb"]
+[ext_resource type="Texture2D" uid="uid://db4778854oft3" path="res://sprites/ui/large-menu.png" id="48_vrx01"]
+[ext_resource type="PackedScene" uid="uid://bt701ksncwhj3" path="res://prefabs/card_prefab.tscn" id="49_1uevf"]
+[ext_resource type="Script" uid="uid://br1ohq604ehgx" path="res://scripts/library.gd" id="50_tc087"]
+[ext_resource type="Script" uid="uid://dvkr8d1odfy10" path="res://scripts/game_manager.gd" id="51_73205"]
+[ext_resource type="Curve" uid="uid://8h3yllw1nart" path="res://miscellanous/buy_price_curve.tres" id="52_0tljd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_boi4p"]
+atlas = ExtResource("3_0loja")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rqpmi"]
+atlas = ExtResource("3_0loja")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2yngh"]
+atlas = ExtResource("4_ids8r")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qqc7k"]
+atlas = ExtResource("4_ids8r")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_egoch"]
+atlas = ExtResource("5_dnhof")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a74ic"]
+atlas = ExtResource("5_dnhof")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iwa5b"]
+atlas = ExtResource("6_1v6qk")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3efn"]
+atlas = ExtResource("6_1v6qk")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qfd86"]
+atlas = ExtResource("7_augu2")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qh7sw"]
+atlas = ExtResource("7_augu2")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yxtlv"]
+atlas = ExtResource("8_tm6hj")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5hair"]
+atlas = ExtResource("8_tm6hj")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nrmhc"]
+atlas = ExtResource("9_kf5aa")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s5rnx"]
+atlas = ExtResource("9_kf5aa")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uypp3"]
+atlas = ExtResource("10_t5ykj")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_blkrb"]
+atlas = ExtResource("10_t5ykj")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bu4jf"]
+atlas = ExtResource("11_e755i")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o7ddy"]
+atlas = ExtResource("11_e755i")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_up3fv"]
+atlas = ExtResource("12_ro3en")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a2wm4"]
+atlas = ExtResource("12_ro3en")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_acwtx"]
+atlas = ExtResource("13_od4ux")
+region = Rect2(0, 0, 480, 550)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t46rf"]
+atlas = ExtResource("13_od4ux")
+region = Rect2(480, 0, 480, 550)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_20t1u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_boi4p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rqpmi")
+}],
+"loop": true,
+"name": &"bargain-0",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2yngh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qqc7k")
+}],
+"loop": true,
+"name": &"bargain-1",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_egoch")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a74ic")
+}],
+"loop": true,
+"name": &"bargain-2",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iwa5b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n3efn")
+}],
+"loop": true,
+"name": &"bargain-3",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qfd86")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qh7sw")
+}],
+"loop": true,
+"name": &"flinch-0",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yxtlv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5hair")
+}],
+"loop": true,
+"name": &"idle-0",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nrmhc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s5rnx")
+}],
+"loop": true,
+"name": &"idle-1",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uypp3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_blkrb")
+}],
+"loop": true,
+"name": &"place-0",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bu4jf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o7ddy")
+}],
+"loop": true,
+"name": &"place-1",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_up3fv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a2wm4")
+}],
+"loop": true,
+"name": &"true-idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_acwtx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t46rf")
+}],
+"loop": true,
+"name": &"wave-0",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nm6dr"]
+atlas = ExtResource("16_152kg")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yu074"]
+atlas = ExtResource("16_152kg")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ju1bk"]
+atlas = ExtResource("17_r4e17")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oiwbt"]
+atlas = ExtResource("17_r4e17")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s87iw"]
+atlas = ExtResource("18_y57op")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ri61t"]
+atlas = ExtResource("18_y57op")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c6y0l"]
+atlas = ExtResource("19_mlv25")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iipve"]
+atlas = ExtResource("19_mlv25")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gfs52"]
+atlas = ExtResource("20_a82wo")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6wjnl"]
+atlas = ExtResource("20_a82wo")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_86ccm"]
+atlas = ExtResource("21_gdvew")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hi7p6"]
+atlas = ExtResource("21_gdvew")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i0l3s"]
+atlas = ExtResource("22_kjtvk")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wa1tl"]
+atlas = ExtResource("22_kjtvk")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_miyjj"]
+atlas = ExtResource("23_xrs0c")
+region = Rect2(0, 0, 350, 360)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ik1s7"]
+atlas = ExtResource("23_xrs0c")
+region = Rect2(0, 360, 350, 360)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnkbs"]
+atlas = ExtResource("24_xljpf")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f6a44"]
+atlas = ExtResource("24_xljpf")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ri202"]
+atlas = ExtResource("25_j4bwh")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rm0nt"]
+atlas = ExtResource("25_j4bwh")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c5mhx"]
+atlas = ExtResource("26_ksmap")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lcn4j"]
+atlas = ExtResource("26_ksmap")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y65c3"]
+atlas = ExtResource("27_ygd8o")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qv1wn"]
+atlas = ExtResource("27_ygd8o")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f71ou"]
+atlas = ExtResource("28_2s0kr")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1eal5"]
+atlas = ExtResource("28_2s0kr")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lqkjd"]
+atlas = ExtResource("29_xaipn")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_klkto"]
+atlas = ExtResource("29_xaipn")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hohog"]
+atlas = ExtResource("30_ndrjj")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7jyvq"]
+atlas = ExtResource("30_ndrjj")
+region = Rect2(0, 350, 350, 350)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s87iw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nm6dr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yu074")
+}],
+"loop": true,
+"name": &"box",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ju1bk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oiwbt")
+}],
+"loop": true,
+"name": &"cans",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s87iw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ri61t")
+}],
+"loop": true,
+"name": &"certification",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c6y0l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iipve")
+}],
+"loop": true,
+"name": &"crown",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gfs52")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6wjnl")
+}],
+"loop": true,
+"name": &"driller\'s glasses",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_86ccm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hi7p6")
+}],
+"loop": true,
+"name": &"folded napkin",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i0l3s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wa1tl")
+}],
+"loop": true,
+"name": &"fragrance diffuser",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_miyjj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ik1s7")
+}],
+"loop": true,
+"name": &"hanging chad",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wnkbs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f6a44")
+}],
+"loop": true,
+"name": &"happy boi",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ri202")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rm0nt")
+}],
+"loop": true,
+"name": &"hourglass",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c5mhx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lcn4j")
+}],
+"loop": true,
+"name": &"megaphone",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y65c3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qv1wn")
+}],
+"loop": true,
+"name": &"mirrored family guy clip",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f71ou")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1eal5")
+}],
+"loop": true,
+"name": &"nickle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lqkjd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_klkto")
+}],
+"loop": true,
+"name": &"picture perfect",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hohog")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7jyvq")
+}],
+"loop": true,
+"name": &"twinkly belt",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=222100355]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2071939981]
+position = Vector2(576, 324)
+
+[node name="background" type="Sprite2D" parent="." unique_id=952350201]
+position = Vector2(574, 289)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("1_bu4jf")
+
+[node name="floor" type="Sprite2D" parent="." unique_id=2060687462]
+position = Vector2(574, 363)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("2_o7ddy")
+
+[node name="homie" type="AnimatedSprite2D" parent="." unique_id=1337725976 node_paths=PackedStringArray("game_manager")]
+position = Vector2(820, 294)
+scale = Vector2(0.6923467, 0.6923467)
+sprite_frames = SubResource("SpriteFrames_20t1u")
+animation = &"place-1"
+script = ExtResource("14_xhfw6")
+game_manager = NodePath("../game_manager")
+
+[node name="box" type="Sprite2D" parent="." unique_id=649530481]
+position = Vector2(620, 571.00006)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("15_1epgm")
+
+[node name="merchandise" type="AnimatedSprite2D" parent="." unique_id=1064016965]
+visible = false
+position = Vector2(606, 434)
+scale = Vector2(0.6252382, 0.6252382)
+sprite_frames = SubResource("SpriteFrames_s87iw")
+animation = &"happy boi"
+frame_progress = 0.77453196
+script = ExtResource("31_ih3m7")
+
+[node name="tag2" type="TextureRect" parent="merchandise" unique_id=1746291514]
+offset_left = 71.97257
+offset_top = -135.94823
+offset_right = 193.97258
+offset_bottom = -95.94823
+rotation = -0.021932244
+scale = Vector2(1.3561599, 1.1299177)
+texture = ExtResource("32_11yus")
+
+[node name="modifier_text" type="Label" parent="merchandise" unique_id=1927727762]
+offset_left = 103.9604
+offset_top = -137.54756
+offset_right = 230.9604
+offset_bottom = -91.20949
+rotation = -0.022689281
+theme_override_font_sizes/font_size = 32
+text = "+ 9999%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="tag" type="TextureRect" parent="merchandise" unique_id=1786879669]
+offset_left = 14.394511
+offset_top = -171.13477
+offset_right = 220.39452
+offset_bottom = -107.134766
+rotation = -0.20800643
+texture = ExtResource("33_b6ruc")
+
+[node name="price_text" type="Label" parent="merchandise" unique_id=1947344567]
+offset_left = 28.789078
+offset_top = -190.32753
+offset_right = 178.78908
+offset_bottom = -123.32753
+rotation = -0.20572117
+scale = Vector2(1.3471807, 1.3471807)
+theme_override_font_sizes/font_size = 38
+text = "$99.99"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="haggling_ui" type="CanvasLayer" parent="." unique_id=753125841]
+
+[node name="submit button" type="TextureButton" parent="haggling_ui" unique_id=1602988991]
+offset_left = 983.00006
+offset_top = 190.00002
+offset_right = 1213.0
+offset_bottom = 265.0
+scale = Vector2(0.70454717, 0.70454717)
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+
+[node name="Label" type="Label" parent="haggling_ui/submit button" unique_id=2076240281]
+layout_mode = 0
+offset_left = 4.2579346
+offset_top = 4.2580566
+offset_right = 225.67664
+offset_bottom = 70.96756
+theme_override_font_sizes/font_size = 38
+text = "Play Hand"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="deal button" type="TextureButton" parent="haggling_ui" unique_id=1349944200]
+offset_left = 983.0001
+offset_top = 246.0
+offset_right = 1213.0001
+offset_bottom = 321.0
+scale = Vector2(0.70454717, 0.70454717)
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+
+[node name="Label" type="Label" parent="haggling_ui/deal button" unique_id=516138455]
+layout_mode = 0
+offset_left = 4.2579346
+offset_top = 4.2580566
+offset_right = 225.67664
+offset_bottom = 70.96756
+theme_override_font_sizes/font_size = 38
+text = "Deal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="no deal button" type="TextureButton" parent="haggling_ui" unique_id=1752024160]
+offset_left = 983.00006
+offset_top = 303.00003
+offset_right = 1213.0
+offset_bottom = 378.00003
+scale = Vector2(0.70454717, 0.70454717)
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+
+[node name="Label" type="Label" parent="haggling_ui/no deal button" unique_id=1104022011]
+layout_mode = 0
+offset_left = 4.2579346
+offset_top = 4.2580566
+offset_right = 225.67664
+offset_bottom = 70.96756
+theme_override_font_sizes/font_size = 38
+text = "No Deal"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hand_parent" type="HBoxContainer" parent="haggling_ui" unique_id=1213482007]
+offset_left = 113.0
+offset_top = 593.0
+offset_right = 1088.0
+offset_bottom = 775.0
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="numbers_corner" type="Control" parent="haggling_ui" unique_id=411221279]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 24.0
+offset_top = 18.0
+offset_right = 64.0
+offset_bottom = 58.0
+
+[node name="tax_menu" type="TextureRect" parent="haggling_ui/numbers_corner" unique_id=1224834394]
+layout_mode = 0
+offset_top = 331.0
+offset_right = 230.0
+offset_bottom = 406.0
+texture = ExtResource("37_fjhjs")
+
+[node name="Label" type="Label" parent="haggling_ui/numbers_corner/tax_menu" unique_id=613872174]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 83.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 24
+text = "Rent"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="tax" type="Label" parent="haggling_ui/numbers_corner/tax_menu" unique_id=168581842]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.37826088
+anchor_top = 0.053333335
+anchor_right = 0.9826087
+anchor_bottom = 0.94666666
+theme_override_font_sizes/font_size = 32
+text = "$10.00"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="bond_display" type="TextureRect" parent="haggling_ui/numbers_corner" unique_id=446156560]
+layout_mode = 0
+offset_top = 78.0
+offset_right = 110.0
+offset_bottom = 233.0
+texture = ExtResource("38_bfu41")
+
+[node name="bond_text" type="Label" parent="haggling_ui/numbers_corner/bond_display" unique_id=1348321300]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.036363635
+anchor_top = 0.48387095
+anchor_right = 0.96363634
+anchor_bottom = 0.9741936
+theme_override_font_sizes/font_size = 32
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="annoyance_display" type="TextureRect" parent="haggling_ui/numbers_corner" unique_id=1811258369]
+layout_mode = 0
+offset_left = 118.0
+offset_top = 78.0
+offset_right = 228.0
+offset_bottom = 233.0
+texture = ExtResource("39_r4ag1")
+
+[node name="annoyance_text" type="Label" parent="haggling_ui/numbers_corner/annoyance_display" unique_id=470667059]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.045454547
+anchor_top = 0.48387095
+anchor_right = 0.96363634
+anchor_bottom = 0.9741936
+theme_override_font_sizes/font_size = 32
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="hands" type="TextureRect" parent="haggling_ui/numbers_corner" unique_id=536231515]
+layout_mode = 0
+offset_left = 118.0
+offset_top = 237.0
+offset_right = 228.0
+offset_bottom = 327.0
+texture = ExtResource("40_v0wtd")
+
+[node name="label" type="Label" parent="haggling_ui/numbers_corner/hands" unique_id=448279544]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 106.0
+offset_bottom = 28.0
+text = "Hands"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hands_text" type="Label" parent="haggling_ui/numbers_corner/hands" unique_id=1778989580]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.036363635
+anchor_top = 0.35555556
+anchor_right = 0.96363634
+anchor_bottom = 0.95555556
+theme_override_font_sizes/font_size = 32
+text = "4"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="rounds" type="TextureRect" parent="haggling_ui/numbers_corner" unique_id=1796392942]
+layout_mode = 0
+offset_top = 237.0
+offset_right = 110.0
+offset_bottom = 327.0
+texture = ExtResource("40_v0wtd")
+
+[node name="label" type="Label" parent="haggling_ui/numbers_corner/rounds" unique_id=2106253387]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 106.0
+offset_bottom = 28.0
+text = "Rounds"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="rounds_left" type="Label" parent="haggling_ui/numbers_corner/rounds" unique_id=798784733]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.036363635
+anchor_top = 0.35555556
+anchor_right = 0.96363634
+anchor_bottom = 0.95555556
+theme_override_font_sizes/font_size = 32
+text = "5"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="money_display" type="TextureRect" parent="haggling_ui/numbers_corner" unique_id=325957023]
+layout_mode = 0
+offset_right = 230.0
+offset_bottom = 75.0
+scale = Vector2(0.9912422, 0.9912422)
+texture = ExtResource("34_155or")
+
+[node name="money" type="Label" parent="haggling_ui/numbers_corner/money_display" unique_id=267670395]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.02173913
+anchor_top = 0.053333335
+anchor_right = 0.9826087
+anchor_bottom = 0.94666666
+theme_override_font_sizes/font_size = 42
+text = "$0"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="trinket_shelf" type="Sprite2D" parent="." unique_id=2121064405]
+position = Vector2(543.99994, 35)
+scale = Vector2(1.0968511, 1.0968511)
+texture = ExtResource("41_sgvw8")
+
+[node name="trinket_parent" type="HBoxContainer" parent="." unique_id=628162923]
+offset_left = 290.0
+offset_top = 22.0
+offset_right = 730.0
+offset_bottom = 62.0
+alignment = 1
+
+[node name="shelf rail" type="Sprite2D" parent="." unique_id=280257704]
+position = Vector2(544, 35)
+scale = Vector2(1.0968511, 1.0968511)
+texture = ExtResource("42_6nfnn")
+
+[node name="trinket_menu" type="CanvasLayer" parent="." unique_id=1982677873]
+visible = false
+
+[node name="background" type="ColorRect" parent="trinket_menu" unique_id=645037635]
+offset_left = -256.0
+offset_top = -67.99999
+offset_right = -216.0
+offset_bottom = -27.999992
+scale = Vector2(44.69596, 20.559088)
+color = Color(0, 0, 0, 0.88235295)
+
+[node name="box" type="TextureRect" parent="trinket_menu" unique_id=523780357]
+offset_left = -118.0
+offset_top = 28.0
+offset_right = 782.0
+offset_bottom = 628.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("43_4ue30")
+
+[node name="shine" type="TextureRect" parent="trinket_menu/box" unique_id=1615448916]
+layout_mode = 0
+offset_left = 150.0
+offset_top = -4.0
+offset_right = 750.0
+offset_bottom = 596.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("44_k42av")
+script = ExtResource("45_gr8w0")
+
+[node name="trinket_menu" type="VBoxContainer" parent="trinket_menu/box" unique_id=951285217]
+layout_mode = 0
+offset_left = 235.0
+offset_top = 117.0
+offset_right = 671.0
+offset_bottom = 479.0
+pivot_offset_ratio = Vector2(0.5, 0)
+size_flags_horizontal = 4
+theme_override_constants/separation = 0
+
+[node name="trinket display" type="TextureRect" parent="trinket_menu/box/trinket_menu" unique_id=1671531667]
+layout_mode = 2
+texture = ExtResource("46_673bd")
+stretch_mode = 3
+
+[node name="info_menu" type="VBoxContainer" parent="trinket_menu/box" unique_id=855301973]
+layout_mode = 0
+offset_left = 762.0
+offset_top = -27.0
+offset_right = 1234.0
+offset_bottom = 619.0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="name" type="Label" parent="trinket_menu/box/info_menu" unique_id=1116643596]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27314225, 0.27314225, 0.27314222, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 48
+text = "Mirrored Family Guy Clip"
+autowrap_mode = 2
+
+[node name="description" type="Label" parent="trinket_menu/box/info_menu" unique_id=932122552]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 24
+text = "If price has increased by over 100% or decreased by 25%, sway price by 20%"
+autowrap_mode = 2
+
+[node name="price" type="Label" parent="trinket_menu/box/info_menu" unique_id=1228394208]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 38
+text = "Sell price: $1.00"
+autowrap_mode = 2
+
+[node name="flavor text" type="Label" parent="trinket_menu/box/info_menu" unique_id=1414767999]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 20
+text = "Proffesionals have standards: Be polite, be efficient, and uh... be really polite"
+autowrap_mode = 2
+
+[node name="buttons" type="HBoxContainer" parent="trinket_menu/box/info_menu" unique_id=984036347]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="keep" type="TextureButton" parent="trinket_menu/box/info_menu/buttons" unique_id=1328690249]
+layout_mode = 2
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+
+[node name="Label" type="Label" parent="trinket_menu/box/info_menu/buttons/keep" unique_id=212138958]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 4.0
+offset_right = 226.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 32
+text = "Keep"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="sell" type="TextureButton" parent="trinket_menu/box/info_menu/buttons" unique_id=548425405]
+layout_mode = 2
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+
+[node name="Label2" type="Label" parent="trinket_menu/box/info_menu/buttons/sell" unique_id=112705274]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 225.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 32
+text = "Sell"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="open button" type="TextureButton" parent="trinket_menu/box" unique_id=986485342]
+visible = false
+layout_mode = 0
+offset_left = -52.0
+offset_top = 250.0
+offset_right = 178.0
+offset_bottom = 325.0
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+
+[node name="Label" type="Label" parent="trinket_menu/box/open button" unique_id=223331964]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 226.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 32
+text = "Open It"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="keep button" type="TextureButton" parent="trinket_menu/box" unique_id=352523149]
+visible = false
+layout_mode = 0
+offset_left = 757.0
+offset_top = 250.0
+offset_right = 987.0
+offset_bottom = 325.0
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+
+[node name="Label" type="Label" parent="trinket_menu/box/keep button" unique_id=396859152]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 226.0
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 28
+text = "Keep Sealed"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="jippy" type="AudioStreamPlayer2D" parent="." unique_id=775844172 node_paths=PackedStringArray("game_manager", "library")]
+script = ExtResource("47_akjxb")
+game_manager = NodePath("../game_manager")
+library = NodePath("../library")
+
+[node name="newcard_menu" type="CanvasLayer" parent="." unique_id=1377495333]
+visible = false
+
+[node name="background" type="TextureRect" parent="newcard_menu" unique_id=1375512427]
+offset_left = 292.0
+offset_top = 120.0
+offset_right = 892.0
+offset_bottom = 540.0
+texture = ExtResource("48_vrx01")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="newcard_menu/background" unique_id=2031700148]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 16.0
+offset_right = 599.0
+offset_bottom = 403.0
+theme_override_constants/separation = 10
+
+[node name="title" type="Label" parent="newcard_menu/background/VBoxContainer" unique_id=849158893]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 32
+text = "Select New Card"
+horizontal_alignment = 1
+
+[node name="card_container" type="HBoxContainer" parent="newcard_menu/background/VBoxContainer" unique_id=478262438]
+layout_mode = 2
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="CardPrefab" parent="newcard_menu/background/VBoxContainer/card_container" unique_id=428842008 instance=ExtResource("49_1uevf")]
+layout_mode = 2
+
+[node name="CardPrefab2" parent="newcard_menu/background/VBoxContainer/card_container" unique_id=1435754170 instance=ExtResource("49_1uevf")]
+layout_mode = 2
+
+[node name="CardPrefab3" parent="newcard_menu/background/VBoxContainer/card_container" unique_id=751133042 instance=ExtResource("49_1uevf")]
+layout_mode = 2
+
+[node name="buttons" type="HBoxContainer" parent="newcard_menu/background/VBoxContainer" unique_id=255604217]
+layout_mode = 2
+theme_override_constants/separation = 77
+alignment = 1
+
+[node name="skip_button2" type="TextureButton" parent="newcard_menu/background/VBoxContainer/buttons" unique_id=2048419603]
+custom_minimum_size = Vector2(100, 55)
+layout_mode = 2
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="newcard_menu/background/VBoxContainer/buttons/skip_button2" unique_id=992953045]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 13.0
+offset_right = 98.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 16
+text = "This one"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="skip_button3" type="TextureButton" parent="newcard_menu/background/VBoxContainer/buttons" unique_id=1125946518]
+custom_minimum_size = Vector2(100, 55)
+layout_mode = 2
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="newcard_menu/background/VBoxContainer/buttons/skip_button3" unique_id=1605683442]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 13.0
+offset_right = 98.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 16
+text = "This one"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="skip_button4" type="TextureButton" parent="newcard_menu/background/VBoxContainer/buttons" unique_id=1347882566]
+custom_minimum_size = Vector2(100, 55)
+layout_mode = 2
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="newcard_menu/background/VBoxContainer/buttons/skip_button4" unique_id=318890365]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 13.0
+offset_right = 98.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 16
+text = "This one"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="skip_container" type="HBoxContainer" parent="newcard_menu/background/VBoxContainer" unique_id=1803972900]
+layout_mode = 2
+alignment = 1
+
+[node name="skip_button" type="TextureButton" parent="newcard_menu/background/VBoxContainer/skip_container" unique_id=425393932]
+custom_minimum_size = Vector2(100, 55)
+layout_mode = 2
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="newcard_menu/background/VBoxContainer/skip_container/skip_button" unique_id=212302903]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 13.0
+offset_right = 98.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 16
+text = "Skip"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="winner" type="Label" parent="." unique_id=347332324]
+visible = false
+offset_left = 186.0
+offset_top = 257.0
+offset_right = 961.0
+offset_bottom = 324.0
+theme_override_font_sizes/font_size = 48
+text = "YAY YOU WIN YAAYAYYAYAYAYAY"
+
+[node name="loser" type="Label" parent="." unique_id=898530711]
+visible = false
+offset_left = 186.0
+offset_top = 257.0
+offset_right = 961.0
+offset_bottom = 324.0
+theme_override_font_sizes/font_size = 48
+text = "you ummmmmm... ermm! lost"
+
+[node name="library" type="Node" parent="." unique_id=895603824 node_paths=PackedStringArray("game_manager")]
+script = ExtResource("50_tc087")
+game_manager = NodePath("../game_manager")
+
+[node name="game_manager" type="Node" parent="." unique_id=2007015026 node_paths=PackedStringArray("price_text", "modifier_text", "money_text", "rounds_text", "tax_text", "hand_parent", "trinket_parent", "annoyance_text", "bond_text", "hands_text", "winner", "loser", "haggling_ui", "trinket_menu", "newcard_menu", "library", "homie", "merchandise", "jippy")]
+script = ExtResource("51_73205")
+selling = false
+buy_price_curve = ExtResource("52_0tljd")
+price_text = NodePath("../merchandise/price_text")
+modifier_text = NodePath("../merchandise/modifier_text")
+money_text = NodePath("../haggling_ui/numbers_corner/money_display/money")
+rounds_text = NodePath("../haggling_ui/numbers_corner/rounds/rounds_left")
+tax_text = NodePath("../haggling_ui/numbers_corner/tax_menu/tax")
+hand_parent = NodePath("../haggling_ui/hand_parent")
+trinket_parent = NodePath("../trinket_parent")
+annoyance_text = NodePath("../haggling_ui/numbers_corner/annoyance_display/annoyance_text")
+bond_text = NodePath("../haggling_ui/numbers_corner/bond_display/bond_text")
+hands_text = NodePath("../haggling_ui/numbers_corner/hands/hands_text")
+winner = NodePath("../win menu")
+loser = NodePath("../lose menu")
+haggling_ui = NodePath("../haggling_ui")
+trinket_menu = NodePath("../trinket_menu/box/trinket_menu")
+newcard_menu = NodePath("../newcard_menu/background/VBoxContainer")
+library = NodePath("../library")
+homie = NodePath("../homie")
+merchandise = NodePath("../merchandise")
+jippy = NodePath("../jippy")
+
+[node name="win menu" type="CanvasLayer" parent="." unique_id=85626765]
+visible = false
+
+[node name="background" type="TextureRect" parent="win menu" unique_id=980436805]
+offset_left = 292.0
+offset_top = 684.0
+offset_right = 892.0
+offset_bottom = 1104.0
+texture = ExtResource("48_vrx01")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="win menu/background" unique_id=511633712]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 582.0
+offset_bottom = 404.0
+alignment = 1
+
+[node name="Label" type="Label" parent="win menu/background/VBoxContainer" unique_id=552072565]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 32
+text = "You paid TONS of rent! Good job!"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="win menu/background/VBoxContainer" unique_id=1149533560]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="endless button" type="TextureButton" parent="win menu/background/VBoxContainer/HBoxContainer" unique_id=1695839777]
+custom_minimum_size = Vector2(100, 55)
+layout_mode = 2
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="win menu/background/VBoxContainer/HBoxContainer/endless button" unique_id=98992749]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 13.0
+offset_right = 98.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 16
+text = "Endless"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="main menu" type="TextureButton" parent="win menu/background/VBoxContainer/HBoxContainer" unique_id=1823497197]
+custom_minimum_size = Vector2(100, 55)
+layout_mode = 2
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="win menu/background/VBoxContainer/HBoxContainer/main menu" unique_id=1690973018]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 13.0
+offset_right = 98.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 16
+text = "Main Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="lose menu" type="CanvasLayer" parent="." unique_id=1979542192]
+visible = false
+
+[node name="background" type="TextureRect" parent="lose menu" unique_id=1987389708]
+offset_left = 292.0
+offset_top = 715.0
+offset_right = 892.0
+offset_bottom = 1135.0
+texture = ExtResource("48_vrx01")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="lose menu/background" unique_id=1578822359]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 582.0
+offset_bottom = 404.0
+alignment = 1
+
+[node name="Label" type="Label" parent="lose menu/background/VBoxContainer" unique_id=819211176]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 32
+text = "You're broke man"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="lose menu/background/VBoxContainer" unique_id=1691245542]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 24
+text = "You got evicted"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="lose menu/background/VBoxContainer" unique_id=1376887205]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="retry" type="TextureButton" parent="lose menu/background/VBoxContainer/HBoxContainer" unique_id=773433781]
+custom_minimum_size = Vector2(100, 55)
+layout_mode = 2
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="lose menu/background/VBoxContainer/HBoxContainer/retry" unique_id=965367146]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 13.0
+offset_right = 98.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 16
+text = "Retry"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="main menu" type="TextureButton" parent="lose menu/background/VBoxContainer/HBoxContainer" unique_id=1671873211]
+custom_minimum_size = Vector2(100, 55)
+layout_mode = 2
+texture_normal = ExtResource("34_155or")
+texture_pressed = ExtResource("35_vtx2l")
+texture_hover = ExtResource("36_63lxy")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="lose menu/background/VBoxContainer/HBoxContainer/main menu" unique_id=1271043999]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 13.0
+offset_right = 98.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 16
+text = "Main Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="button_down" from="haggling_ui/submit button" to="game_manager" method="_on_submit_button_button_down"]
+[connection signal="button_down" from="haggling_ui/deal button" to="game_manager" method="_on_deal_button_button_down"]
+[connection signal="button_down" from="haggling_ui/no deal button" to="game_manager" method="_on_no_deal_button_button_down"]
+[connection signal="button_down" from="trinket_menu/box/info_menu/buttons/keep" to="game_manager" method="_on_yes_button_down"]
+[connection signal="button_down" from="trinket_menu/box/info_menu/buttons/sell" to="game_manager" method="_on_no_button_down"]
+[connection signal="button_down" from="trinket_menu/box/open button" to="game_manager" method="_on_yes_button_down"]
+[connection signal="button_down" from="trinket_menu/box/keep button" to="game_manager" method="_on_no_button_down"]
+[connection signal="button_down" from="win menu/background/VBoxContainer/HBoxContainer/endless button" to="game_manager" method="_on_yes_button_down"]
+[connection signal="button_down" from="win menu/background/VBoxContainer/HBoxContainer/main menu" to="game_manager" method="_on_no_button_down"]
+[connection signal="button_down" from="lose menu/background/VBoxContainer/HBoxContainer/retry" to="game_manager" method="_on_yes_button_down"]
+[connection signal="button_down" from="lose menu/background/VBoxContainer/HBoxContainer/main menu" to="game_manager" method="_on_no_button_down"]

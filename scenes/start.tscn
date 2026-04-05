@@ -1,0 +1,543 @@
+[gd_scene format=3 uid="uid://cx1aehv5p17oa"]
+
+[ext_resource type="Texture2D" uid="uid://b744vx522jepe" path="res://sprites/scenery/main menu.png" id="1_1nvso"]
+[ext_resource type="Texture2D" uid="uid://bt0i5rwj0inbr" path="res://sprites/homeless/main-0.png" id="2_gsp51"]
+[ext_resource type="Texture2D" uid="uid://boxwprq5t63pv" path="res://sprites/homeless/main-1.png" id="3_r8uic"]
+[ext_resource type="Texture2D" uid="uid://b7423rm162y6i" path="res://sprites/homeless/main-2.png" id="4_x1pfr"]
+[ext_resource type="Texture2D" uid="uid://bkid0fad6lrfr" path="res://sprites/homeless/main-3.png" id="5_n0tym"]
+[ext_resource type="Script" uid="uid://oo4jwf4fwsym" path="res://scripts/main-homie.gd" id="6_8jfef"]
+[ext_resource type="Script" uid="uid://dk03prl6v15cn" path="res://scripts/main-buttons.gd" id="7_qfvu4"]
+[ext_resource type="Texture2D" uid="uid://b0j22lkqybni1" path="res://sprites/ui/long-menu.png" id="8_twuju"]
+[ext_resource type="Texture2D" uid="uid://bk8f5wbxtvn7f" path="res://sprites/ui/dark-evil-menu.png" id="9_aox1m"]
+[ext_resource type="Texture2D" uid="uid://dfm0nhssrefmb" path="res://sprites/ui/dark-menu.png" id="10_hp05y"]
+[ext_resource type="AudioStream" uid="uid://cn5ea3hw4pppb" path="res://audio/jippy/More Record Sales.wav" id="11_g3i1d"]
+[ext_resource type="Script" uid="uid://d1p06j6niww0r" path="res://scripts/main-jippy.gd" id="12_cdrmf"]
+[ext_resource type="Texture2D" uid="uid://dibxylagv2fcc" path="res://sprites/ui/jippy.jpg" id="13_r8uic"]
+[ext_resource type="Texture2D" uid="uid://db4778854oft3" path="res://sprites/ui/large-menu.png" id="14_x1pfr"]
+[ext_resource type="Script" uid="uid://qoed2q0sdov7" path="res://scripts/volume_slider.gd" id="15_x1pfr"]
+[ext_resource type="Texture2D" uid="uid://da0as17bc5767" path="res://sprites/tutorial/0.png" id="16_n0tym"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oiuna"]
+atlas = ExtResource("2_gsp51")
+region = Rect2(0, 0, 1440, 810)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4a3qj"]
+atlas = ExtResource("2_gsp51")
+region = Rect2(0, 810, 1440, 810)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pob1m"]
+atlas = ExtResource("3_r8uic")
+region = Rect2(0, 0, 1440, 810)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gophc"]
+atlas = ExtResource("3_r8uic")
+region = Rect2(0, 810, 1440, 810)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p0nl4"]
+atlas = ExtResource("4_x1pfr")
+region = Rect2(0, 0, 1440, 810)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_da165"]
+atlas = ExtResource("4_x1pfr")
+region = Rect2(0, 810, 1440, 810)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r8ukj"]
+atlas = ExtResource("5_n0tym")
+region = Rect2(0, 0, 1440, 810)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1colc"]
+atlas = ExtResource("5_n0tym")
+region = Rect2(0, 810, 1440, 810)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g38d0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oiuna")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4a3qj")
+}],
+"loop": true,
+"name": &"0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pob1m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gophc")
+}],
+"loop": true,
+"name": &"1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p0nl4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_da165")
+}],
+"loop": true,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r8ukj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1colc")
+}],
+"loop": true,
+"name": &"3",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1494864555]
+
+[node name="background" type="Sprite2D" parent="." unique_id=1031860825]
+position = Vector2(576.00006, 319)
+scale = Vector2(0.8163872, 0.8163872)
+texture = ExtResource("1_1nvso")
+
+[node name="homie" type="AnimatedSprite2D" parent="." unique_id=1557256734]
+position = Vector2(576, 319)
+scale = Vector2(0.816, 0.816)
+sprite_frames = SubResource("SpriteFrames_g38d0")
+animation = &"0"
+script = ExtResource("6_8jfef")
+
+[node name="Label" type="Label" parent="homie" unique_id=84577879]
+offset_left = -662.9902
+offset_top = -354.1667
+offset_right = -269.99017
+offset_bottom = -184.16669
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 124
+text = "Homie"
+
+[node name="buttons" type="VBoxContainer" parent="." unique_id=1543034803 node_paths=PackedStringArray("credits", "options", "tutorial", "dimmer")]
+offset_left = 864.0
+offset_top = 71.0
+offset_right = 1094.0
+offset_bottom = 146.0
+theme_override_constants/separation = 25
+script = ExtResource("7_qfvu4")
+credits = NodePath("../credits")
+options = NodePath("../options")
+tutorial = NodePath("../tutorial")
+dimmer = NodePath("../dimmer")
+
+[node name="start" type="TextureButton" parent="buttons" unique_id=999421384]
+custom_minimum_size = Vector2(100, 75)
+layout_mode = 2
+texture_normal = ExtResource("8_twuju")
+texture_pressed = ExtResource("9_aox1m")
+texture_hover = ExtResource("10_hp05y")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="buttons/start" unique_id=1653974005]
+layout_mode = 0
+offset_left = 3.979126
+offset_top = 3.0
+offset_right = 225.48291
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 32
+text = "Start"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="tutorial" type="TextureButton" parent="buttons" unique_id=659062754]
+custom_minimum_size = Vector2(100, 75)
+layout_mode = 2
+texture_normal = ExtResource("8_twuju")
+texture_pressed = ExtResource("9_aox1m")
+texture_hover = ExtResource("10_hp05y")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="buttons/tutorial" unique_id=100526688]
+layout_mode = 0
+offset_left = 3.979126
+offset_top = 3.0
+offset_right = 225.48291
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 32
+text = "Tutorial"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="options" type="TextureButton" parent="buttons" unique_id=2142997844]
+custom_minimum_size = Vector2(100, 75)
+layout_mode = 2
+texture_normal = ExtResource("8_twuju")
+texture_pressed = ExtResource("9_aox1m")
+texture_hover = ExtResource("10_hp05y")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="buttons/options" unique_id=1390470284]
+layout_mode = 0
+offset_left = 3.979126
+offset_top = 3.0
+offset_right = 225.48291
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 32
+text = "Options"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="credits" type="TextureButton" parent="buttons" unique_id=1528431028]
+custom_minimum_size = Vector2(100, 75)
+layout_mode = 2
+texture_normal = ExtResource("8_twuju")
+texture_pressed = ExtResource("9_aox1m")
+texture_hover = ExtResource("10_hp05y")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="buttons/credits" unique_id=1231345817]
+layout_mode = 0
+offset_left = 3.979126
+offset_top = 3.0
+offset_right = 225.48291
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 32
+text = "Credits"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="quit" type="TextureButton" parent="buttons" unique_id=521265945]
+custom_minimum_size = Vector2(100, 75)
+layout_mode = 2
+texture_normal = ExtResource("8_twuju")
+texture_pressed = ExtResource("9_aox1m")
+texture_hover = ExtResource("10_hp05y")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="buttons/quit" unique_id=961814637]
+layout_mode = 0
+offset_left = 3.979126
+offset_top = 3.0
+offset_right = 225.48291
+offset_bottom = 71.0
+theme_override_font_sizes/font_size = 32
+text = "Quit"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="jippy" type="AudioStreamPlayer2D" parent="." unique_id=518198573]
+stream = ExtResource("11_g3i1d")
+script = ExtResource("12_cdrmf")
+
+[node name="dimmer" type="ColorRect" parent="." unique_id=1440372729]
+visible = false
+offset_left = -257.0
+offset_top = -112.0
+offset_right = -217.0
+offset_bottom = -72.0
+scale = Vector2(44.426693, 20.904516)
+color = Color(0, 0, 0, 0.7137255)
+
+[node name="credits" type="CanvasLayer" parent="." unique_id=1175893176]
+visible = false
+
+[node name="credits" type="TextureRect" parent="credits" unique_id=169196642]
+offset_left = 292.0
+offset_top = 137.0
+offset_right = 892.0
+offset_bottom = 557.0
+texture = ExtResource("14_x1pfr")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="credits/credits" unique_id=1425012580]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 18.0
+offset_right = 566.0
+offset_bottom = 409.0
+theme_override_constants/separation = 2
+
+[node name="Label" type="Label" parent="credits/credits/VBoxContainer" unique_id=1968295667]
+z_index = 1
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 32
+text = "Credit where credit's due"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="credits/credits/VBoxContainer" unique_id=1620068509]
+z_index = 1
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 20
+text = "I put together the entirety of the game, but had HEAVY inspiration from Balatro and Potionomics, both incredible games you should check out"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="credits/credits/VBoxContainer" unique_id=1845240888]
+layout_mode = 2
+theme_override_constants/separation = 61
+alignment = 1
+
+[node name="Label" type="Label" parent="credits/credits/VBoxContainer/HBoxContainer" unique_id=155872611]
+z_index = 1
+custom_minimum_size = Vector2(275, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 18
+text = "All of the music was done by Your Best Friend Jippy, check out their bandcamp"
+autowrap_mode = 2
+
+[node name="LinkButton" type="LinkButton" parent="credits/credits/VBoxContainer/HBoxContainer/Label" unique_id=602350525]
+layout_mode = 0
+offset_left = 177.0
+offset_top = 58.0
+offset_right = 217.0
+offset_bottom = 98.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 18
+text = "here"
+uri = "https://jippy.bandcamp.com"
+
+[node name="jippy" type="TextureRect" parent="credits/credits/VBoxContainer/HBoxContainer" unique_id=1716652048]
+z_index = 1
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+texture = ExtResource("13_r8uic")
+expand_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="credits/credits/VBoxContainer" unique_id=1961626281]
+layout_mode = 2
+alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="credits/credits/VBoxContainer/HBoxContainer2" unique_id=1912382439]
+custom_minimum_size = Vector2(175, 100)
+layout_mode = 2
+texture_normal = ExtResource("8_twuju")
+texture_pressed = ExtResource("9_aox1m")
+texture_hover = ExtResource("10_hp05y")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="credits/credits/VBoxContainer/HBoxContainer2/TextureButton" unique_id=1196477478]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 24.0
+offset_right = 172.0
+offset_bottom = 76.0
+theme_override_font_sizes/font_size = 24
+text = "Back"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="options" type="CanvasLayer" parent="." unique_id=1106776616]
+visible = false
+
+[node name="options" type="TextureRect" parent="options" unique_id=1199844704]
+offset_left = 292.0
+offset_top = 137.0
+offset_right = 892.0
+offset_bottom = 557.0
+texture = ExtResource("14_x1pfr")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="options/options" unique_id=470672364]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 18.0
+offset_right = 566.0
+offset_bottom = 409.0
+theme_override_constants/separation = 30
+
+[node name="Label" type="Label" parent="options/options/VBoxContainer" unique_id=116228724]
+z_index = 1
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 38
+text = "Options"
+horizontal_alignment = 1
+
+[node name="sliders" type="VBoxContainer" parent="options/options/VBoxContainer" unique_id=301254940]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="options/options/VBoxContainer/sliders" unique_id=1837057601]
+z_index = 1
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 26
+text = "Master Volume"
+horizontal_alignment = 1
+
+[node name="HSlider" type="HSlider" parent="options/options/VBoxContainer/sliders" unique_id=1070352699]
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+value = 1.0
+script = ExtResource("15_x1pfr")
+
+[node name="Label3" type="Label" parent="options/options/VBoxContainer/sliders" unique_id=667797927]
+z_index = 1
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 26
+text = "Apprentice Volume"
+horizontal_alignment = 1
+
+[node name="HSlider2" type="HSlider" parent="options/options/VBoxContainer/sliders" unique_id=2072420924]
+layout_mode = 2
+max_value = 1.0
+step = 0.1
+value = 0.7
+
+[node name="Label4" type="Label" parent="options/options/VBoxContainer/sliders" unique_id=369842385]
+z_index = 1
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 26
+text = "Servant Volume"
+horizontal_alignment = 1
+
+[node name="HSlider3" type="HSlider" parent="options/options/VBoxContainer/sliders" unique_id=1912661467]
+layout_mode = 2
+max_value = 1.0
+step = 0.25
+
+[node name="back" type="HBoxContainer" parent="options/options/VBoxContainer" unique_id=1877023439]
+layout_mode = 2
+alignment = 1
+
+[node name="TextureButton2" type="TextureButton" parent="options/options/VBoxContainer/back" unique_id=1526371606]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 2
+texture_normal = ExtResource("8_twuju")
+texture_pressed = ExtResource("9_aox1m")
+texture_hover = ExtResource("10_hp05y")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="options/options/VBoxContainer/back/TextureButton2" unique_id=1049068967]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 21.0
+offset_right = 196.0
+offset_bottom = 79.0
+theme_override_font_sizes/font_size = 24
+text = "Back"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="tutorial" type="CanvasLayer" parent="." unique_id=1411848409]
+visible = false
+
+[node name="tutorial" type="TextureRect" parent="tutorial" unique_id=1627639028]
+offset_left = 292.0
+offset_top = 137.0
+offset_right = 892.0
+offset_bottom = 557.0
+texture = ExtResource("14_x1pfr")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="tutorial/tutorial" unique_id=2051239940]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 18.0
+offset_right = 566.0
+offset_bottom = 409.0
+theme_override_constants/separation = 30
+
+[node name="title" type="Label" parent="tutorial/tutorial/VBoxContainer" unique_id=1562684365]
+z_index = 1
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 38
+text = "Page 0"
+horizontal_alignment = 1
+
+[node name="content" type="HBoxContainer" parent="tutorial/tutorial/VBoxContainer" unique_id=1415207296]
+layout_mode = 2
+theme_override_constants/separation = 108
+
+[node name="Label" type="Label" parent="tutorial/tutorial/VBoxContainer/content" unique_id=794355679]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.27450982, 0.27450982, 0.27450982, 1)
+theme_override_constants/outline_size = 6
+text = "The client also has a bond meter. You can increase bond with the client to multiply your price sways. 10 bond multiplies says by 10%, 20 bond multiplies by 20%, etc. Bond has no cap."
+autowrap_mode = 2
+
+[node name="image" type="TextureRect" parent="tutorial/tutorial/VBoxContainer/content" unique_id=1921009078]
+custom_minimum_size = Vector2(0, 175)
+layout_mode = 2
+texture = ExtResource("16_n0tym")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="buttons" type="HBoxContainer" parent="tutorial/tutorial/VBoxContainer" unique_id=1986385223]
+layout_mode = 2
+theme_override_constants/separation = 72
+alignment = 1
+
+[node name="TextureButton2" type="TextureButton" parent="tutorial/tutorial/VBoxContainer/buttons" unique_id=902436471]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 2
+texture_normal = ExtResource("8_twuju")
+texture_pressed = ExtResource("9_aox1m")
+texture_hover = ExtResource("10_hp05y")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="tutorial/tutorial/VBoxContainer/buttons/TextureButton2" unique_id=587229143]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 21.0
+offset_right = 196.0
+offset_bottom = 79.0
+theme_override_font_sizes/font_size = 24
+text = "Back"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton3" type="TextureButton" parent="tutorial/tutorial/VBoxContainer/buttons" unique_id=1444938516]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 2
+texture_normal = ExtResource("8_twuju")
+texture_pressed = ExtResource("9_aox1m")
+texture_hover = ExtResource("10_hp05y")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="tutorial/tutorial/VBoxContainer/buttons/TextureButton3" unique_id=1566383509]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 21.0
+offset_right = 196.0
+offset_bottom = 79.0
+theme_override_font_sizes/font_size = 24
+text = "Next"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="button_down" from="buttons/start" to="buttons" method="_on_start_button_down"]
+[connection signal="button_down" from="buttons/tutorial" to="buttons" method="_on_tutorial_button_down"]
+[connection signal="button_down" from="buttons/options" to="buttons" method="_on_options_button_down"]
+[connection signal="button_down" from="buttons/credits" to="buttons" method="_on_credits_button_down"]
+[connection signal="button_down" from="buttons/quit" to="buttons" method="_on_quit_button_down"]
+[connection signal="button_down" from="credits/credits/VBoxContainer/HBoxContainer2/TextureButton" to="buttons" method="_quit_credits_button_down"]
+[connection signal="button_down" from="options/options/VBoxContainer/back/TextureButton2" to="buttons" method="_on_quit_options_button_down"]
+[connection signal="button_down" from="tutorial/tutorial/VBoxContainer/buttons/TextureButton2" to="buttons" method="_on_previous_tutorial_button_down"]
+[connection signal="button_down" from="tutorial/tutorial/VBoxContainer/buttons/TextureButton3" to="buttons" method="_on_nex_tutorial_button_down"]
